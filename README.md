@@ -28,9 +28,9 @@
     go run . "Hello"
 
 ## With Banner style
-    go run . "Hello" standard    
-    go run . "Hello" shadow  
-    go run . "Hello" thinkertoy  
+    go run . "Hello" standard.txt   
+    go run . "Hello" shadow.txt 
+    go run . "Hello" thinkertoy.txt 
 
 ## Example Output
  _    _          _   _          
